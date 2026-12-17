@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>写真ギャラリー | SHADOW LADIES PRO-AM TOURNAMENT</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#0d0d0d; color:#f2ead8; font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif; }
+  header { padding:36px 16px 20px; text-align:center; border-bottom:2px solid #c9a227; }
+  header .en { color:#c9a227; letter-spacing:.18em; font-size:13px; }
+  header h1 { font-size:24px; margin:10px 0 6px; letter-spacing:.06em; }
+  header .meta { color:#b9b09a; font-size:13px; line-height:1.7; }
+  .note { max-width:860px; margin:18px auto 4px; padding:0 16px; color:#b9b09a; font-size:13px; line-height:1.8; text-align:center; }
+  .grid { max-width:1100px; margin:14px auto 48px; padding:0 8px; display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:6px; }
+  .cell { display:block; background:#1a1a1a; }
+  .cell img { width:100%; height:150px; object-fit:cover; display:block; }
+  footer { text-align:center; color:#8a8271; font-size:12px; padding:0 16px 40px; line-height:1.8; }
+  #viewer { position:fixed; inset:0; background:rgba(0,0,0,.94); display:none; flex-direction:column; align-items:center; justify-content:center; z-index:50; }
+  #viewer.open { display:flex; }
+  #viewer img { max-width:96vw; max-height:78vh; object-fit:contain; }
+  #viewer .bar { margin-top:14px; display:flex; gap:10px; }
+  #viewer button, #viewer a.dl { background:#c9a227; color:#111; border:none; padding:10px 18px; font-size:14px; text-decoration:none; cursor:pointer; font-weight:700; }
+  #viewer .nav { position:absolute; top:50%; transform:translateY(-50%); background:rgba(201,162,39,.9); color:#111; border:none; width:44px; height:56px; font-size:22px; cursor:pointer; }
+  #prevBtn { left:8px; } #nextBtn { right:8px; }
+  #closeBtn { position:absolute; top:12px; right:12px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="en">SHADOW LADIES PRO-AM TOURNAMENT</div>
+  <h1>写真ギャラリー</h1>
+  <div class="meta">2026年12月3日（木） デイリー信楽カントリー倶楽部<br>全171枚</div>
+</header>
+<p class="note">写真をタップすると大きく表示されます。保存したい写真は、大きく表示したあと「保存する」ボタン、または写真の長押しから保存できます。</p>
+<div class="grid">
+<a class="cell" href="photos/DSC04126.jpeg" data-full="photos/DSC04126.jpeg"><img src="thumbs/DSC04126.jpeg" alt="DSC04126.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04127.jpeg" data-full="photos/DSC04127.jpeg"><img src="thumbs/DSC04127.jpeg" alt="DSC04127.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04129.jpeg" data-full="photos/DSC04129.jpeg"><img src="thumbs/DSC04129.jpeg" alt="DSC04129.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04130.jpeg" data-full="photos/DSC04130.jpeg"><img src="thumbs/DSC04130.jpeg" alt="DSC04130.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04131.jpeg" data-full="photos/DSC04131.jpeg"><img src="thumbs/DSC04131.jpeg" alt="DSC04131.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04133.jpeg" data-full="photos/DSC04133.jpeg"><img src="thumbs/DSC04133.jpeg" alt="DSC04133.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04138.jpeg" data-full="photos/DSC04138.jpeg"><img src="thumbs/DSC04138.jpeg" alt="DSC04138.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04139.jpeg" data-full="photos/DSC04139.jpeg"><img src="thumbs/DSC04139.jpeg" alt="DSC04139.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04156.jpeg" data-full="photos/DSC04156.jpeg"><img src="thumbs/DSC04156.jpeg" alt="DSC04156.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04157.jpeg" data-full="photos/DSC04157.jpeg"><img src="thumbs/DSC04157.jpeg" alt="DSC04157.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04158.jpeg" data-full="photos/DSC04158.jpeg"><img src="thumbs/DSC04158.jpeg" alt="DSC04158.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04159.jpeg" data-full="photos/DSC04159.jpeg"><img src="thumbs/DSC04159.jpeg" alt="DSC04159.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04178.jpeg" data-full="photos/DSC04178.jpeg"><img src="thumbs/DSC04178.jpeg" alt="DSC04178.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04179.jpeg" data-full="photos/DSC04179.jpeg"><img src="thumbs/DSC04179.jpeg" alt="DSC04179.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04185.jpeg" data-full="photos/DSC04185.jpeg"><img src="thumbs/DSC04185.jpeg" alt="DSC04185.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04206.jpeg" data-full="photos/DSC04206.jpeg"><img src="thumbs/DSC04206.jpeg" alt="DSC04206.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04207.jpeg" data-full="photos/DSC04207.jpeg"><img src="thumbs/DSC04207.jpeg" alt="DSC04207.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04231.jpeg" data-full="photos/DSC04231.jpeg"><img src="thumbs/DSC04231.jpeg" alt="DSC04231.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04232.jpeg" data-full="photos/DSC04232.jpeg"><img src="thumbs/DSC04232.jpeg" alt="DSC04232.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04234.jpeg" data-full="photos/DSC04234.jpeg"><img src="thumbs/DSC04234.jpeg" alt="DSC04234.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04254.jpeg" data-full="photos/DSC04254.jpeg"><img src="thumbs/DSC04254.jpeg" alt="DSC04254.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04255.jpeg" data-full="photos/DSC04255.jpeg"><img src="thumbs/DSC04255.jpeg" alt="DSC04255.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04265.jpeg" data-full="photos/DSC04265.jpeg"><img src="thumbs/DSC04265.jpeg" alt="DSC04265.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04273.jpeg" data-full="photos/DSC04273.jpeg"><img src="thumbs/DSC04273.jpeg" alt="DSC04273.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04282.jpeg" data-full="photos/DSC04282.jpeg"><img src="thumbs/DSC04282.jpeg" alt="DSC04282.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04283.jpeg" data-full="photos/DSC04283.jpeg"><img src="thumbs/DSC04283.jpeg" alt="DSC04283.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04286.jpeg" data-full="photos/DSC04286.jpeg"><img src="thumbs/DSC04286.jpeg" alt="DSC04286.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04292.jpeg" data-full="photos/DSC04292.jpeg"><img src="thumbs/DSC04292.jpeg" alt="DSC04292.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04303.jpeg" data-full="photos/DSC04303.jpeg"><img src="thumbs/DSC04303.jpeg" alt="DSC04303.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04311.jpeg" data-full="photos/DSC04311.jpeg"><img src="thumbs/DSC04311.jpeg" alt="DSC04311.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04316.jpeg" data-full="photos/DSC04316.jpeg"><img src="thumbs/DSC04316.jpeg" alt="DSC04316.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04319.jpeg" data-full="photos/DSC04319.jpeg"><img src="thumbs/DSC04319.jpeg" alt="DSC04319.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04321.jpeg" data-full="photos/DSC04321.jpeg"><img src="thumbs/DSC04321.jpeg" alt="DSC04321.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04322.jpeg" data-full="photos/DSC04322.jpeg"><img src="thumbs/DSC04322.jpeg" alt="DSC04322.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04323.jpeg" data-full="photos/DSC04323.jpeg"><img src="thumbs/DSC04323.jpeg" alt="DSC04323.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04339.jpeg" data-full="photos/DSC04339.jpeg"><img src="thumbs/DSC04339.jpeg" alt="DSC04339.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04340.jpeg" data-full="photos/DSC04340.jpeg"><img src="thumbs/DSC04340.jpeg" alt="DSC04340.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04341.jpeg" data-full="photos/DSC04341.jpeg"><img src="thumbs/DSC04341.jpeg" alt="DSC04341.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04350.jpeg" data-full="photos/DSC04350.jpeg"><img src="thumbs/DSC04350.jpeg" alt="DSC04350.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04365.jpeg" data-full="photos/DSC04365.jpeg"><img src="thumbs/DSC04365.jpeg" alt="DSC04365.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04382.jpeg" data-full="photos/DSC04382.jpeg"><img src="thumbs/DSC04382.jpeg" alt="DSC04382.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04383.jpeg" data-full="photos/DSC04383.jpeg"><img src="thumbs/DSC04383.jpeg" alt="DSC04383.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04391.jpeg" data-full="photos/DSC04391.jpeg"><img src="thumbs/DSC04391.jpeg" alt="DSC04391.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04392.jpeg" data-full="photos/DSC04392.jpeg"><img src="thumbs/DSC04392.jpeg" alt="DSC04392.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04421.jpeg" data-full="photos/DSC04421.jpeg"><img src="thumbs/DSC04421.jpeg" alt="DSC04421.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04422.jpeg" data-full="photos/DSC04422.jpeg"><img src="thumbs/DSC04422.jpeg" alt="DSC04422.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04426.jpeg" data-full="photos/DSC04426.jpeg"><img src="thumbs/DSC04426.jpeg" alt="DSC04426.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04442.jpeg" data-full="photos/DSC04442.jpeg"><img src="thumbs/DSC04442.jpeg" alt="DSC04442.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04447.jpeg" data-full="photos/DSC04447.jpeg"><img src="thumbs/DSC04447.jpeg" alt="DSC04447.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04454.jpeg" data-full="photos/DSC04454.jpeg"><img src="thumbs/DSC04454.jpeg" alt="DSC04454.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04455.jpeg" data-full="photos/DSC04455.jpeg"><img src="thumbs/DSC04455.jpeg" alt="DSC04455.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04456.jpeg" data-full="photos/DSC04456.jpeg"><img src="thumbs/DSC04456.jpeg" alt="DSC04456.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04467.jpeg" data-full="photos/DSC04467.jpeg"><img src="thumbs/DSC04467.jpeg" alt="DSC04467.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04473.jpeg" data-full="photos/DSC04473.jpeg"><img src="thumbs/DSC04473.jpeg" alt="DSC04473.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04485.jpeg" data-full="photos/DSC04485.jpeg"><img src="thumbs/DSC04485.jpeg" alt="DSC04485.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04486.jpeg" data-full="photos/DSC04486.jpeg"><img src="thumbs/DSC04486.jpeg" alt="DSC04486.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04505.jpeg" data-full="photos/DSC04505.jpeg"><img src="thumbs/DSC04505.jpeg" alt="DSC04505.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04506.jpeg" data-full="photos/DSC04506.jpeg"><img src="thumbs/DSC04506.jpeg" alt="DSC04506.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04507.jpeg" data-full="photos/DSC04507.jpeg"><img src="thumbs/DSC04507.jpeg" alt="DSC04507.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04511.jpeg" data-full="photos/DSC04511.jpeg"><img src="thumbs/DSC04511.jpeg" alt="DSC04511.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04523.jpeg" data-full="photos/DSC04523.jpeg"><img src="thumbs/DSC04523.jpeg" alt="DSC04523.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04532.jpeg" data-full="photos/DSC04532.jpeg"><img src="thumbs/DSC04532.jpeg" alt="DSC04532.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04533.jpeg" data-full="photos/DSC04533.jpeg"><img src="thumbs/DSC04533.jpeg" alt="DSC04533.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04534.jpeg" data-full="photos/DSC04534.jpeg"><img src="thumbs/DSC04534.jpeg" alt="DSC04534.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04554.jpeg" data-full="photos/DSC04554.jpeg"><img src="thumbs/DSC04554.jpeg" alt="DSC04554.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04558.jpeg" data-full="photos/DSC04558.jpeg"><img src="thumbs/DSC04558.jpeg" alt="DSC04558.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04575.jpeg" data-full="photos/DSC04575.jpeg"><img src="thumbs/DSC04575.jpeg" alt="DSC04575.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04577.jpeg" data-full="photos/DSC04577.jpeg"><img src="thumbs/DSC04577.jpeg" alt="DSC04577.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04578.jpeg" data-full="photos/DSC04578.jpeg"><img src="thumbs/DSC04578.jpeg" alt="DSC04578.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04579.jpeg" data-full="photos/DSC04579.jpeg"><img src="thumbs/DSC04579.jpeg" alt="DSC04579.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04594.jpeg" data-full="photos/DSC04594.jpeg"><img src="thumbs/DSC04594.jpeg" alt="DSC04594.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04595.jpeg" data-full="photos/DSC04595.jpeg"><img src="thumbs/DSC04595.jpeg" alt="DSC04595.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04609.jpeg" data-full="photos/DSC04609.jpeg"><img src="thumbs/DSC04609.jpeg" alt="DSC04609.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04610.jpeg" data-full="photos/DSC04610.jpeg"><img src="thumbs/DSC04610.jpeg" alt="DSC04610.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04619.jpeg" data-full="photos/DSC04619.jpeg"><img src="thumbs/DSC04619.jpeg" alt="DSC04619.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04635.jpeg" data-full="photos/DSC04635.jpeg"><img src="thumbs/DSC04635.jpeg" alt="DSC04635.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04636.jpeg" data-full="photos/DSC04636.jpeg"><img src="thumbs/DSC04636.jpeg" alt="DSC04636.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04649.jpeg" data-full="photos/DSC04649.jpeg"><img src="thumbs/DSC04649.jpeg" alt="DSC04649.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04666.jpeg" data-full="photos/DSC04666.jpeg"><img src="thumbs/DSC04666.jpeg" alt="DSC04666.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04675.jpeg" data-full="photos/DSC04675.jpeg"><img src="thumbs/DSC04675.jpeg" alt="DSC04675.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04680.jpeg" data-full="photos/DSC04680.jpeg"><img src="thumbs/DSC04680.jpeg" alt="DSC04680.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04681.jpeg" data-full="photos/DSC04681.jpeg"><img src="thumbs/DSC04681.jpeg" alt="DSC04681.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04682.jpeg" data-full="photos/DSC04682.jpeg"><img src="thumbs/DSC04682.jpeg" alt="DSC04682.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04685.jpeg" data-full="photos/DSC04685.jpeg"><img src="thumbs/DSC04685.jpeg" alt="DSC04685.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04693.jpeg" data-full="photos/DSC04693.jpeg"><img src="thumbs/DSC04693.jpeg" alt="DSC04693.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04698.jpeg" data-full="photos/DSC04698.jpeg"><img src="thumbs/DSC04698.jpeg" alt="DSC04698.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04712.jpeg" data-full="photos/DSC04712.jpeg"><img src="thumbs/DSC04712.jpeg" alt="DSC04712.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04713.jpeg" data-full="photos/DSC04713.jpeg"><img src="thumbs/DSC04713.jpeg" alt="DSC04713.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04714.jpeg" data-full="photos/DSC04714.jpeg"><img src="thumbs/DSC04714.jpeg" alt="DSC04714.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04727.jpeg" data-full="photos/DSC04727.jpeg"><img src="thumbs/DSC04727.jpeg" alt="DSC04727.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04729.jpeg" data-full="photos/DSC04729.jpeg"><img src="thumbs/DSC04729.jpeg" alt="DSC04729.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04730.jpeg" data-full="photos/DSC04730.jpeg"><img src="thumbs/DSC04730.jpeg" alt="DSC04730.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04738.jpeg" data-full="photos/DSC04738.jpeg"><img src="thumbs/DSC04738.jpeg" alt="DSC04738.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04739.jpeg" data-full="photos/DSC04739.jpeg"><img src="thumbs/DSC04739.jpeg" alt="DSC04739.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04740.jpeg" data-full="photos/DSC04740.jpeg"><img src="thumbs/DSC04740.jpeg" alt="DSC04740.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04743.jpeg" data-full="photos/DSC04743.jpeg"><img src="thumbs/DSC04743.jpeg" alt="DSC04743.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04745.jpeg" data-full="photos/DSC04745.jpeg"><img src="thumbs/DSC04745.jpeg" alt="DSC04745.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04750.jpeg" data-full="photos/DSC04750.jpeg"><img src="thumbs/DSC04750.jpeg" alt="DSC04750.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04759.jpeg" data-full="photos/DSC04759.jpeg"><img src="thumbs/DSC04759.jpeg" alt="DSC04759.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04764.jpeg" data-full="photos/DSC04764.jpeg"><img src="thumbs/DSC04764.jpeg" alt="DSC04764.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04774.jpeg" data-full="photos/DSC04774.jpeg"><img src="thumbs/DSC04774.jpeg" alt="DSC04774.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04775.jpeg" data-full="photos/DSC04775.jpeg"><img src="thumbs/DSC04775.jpeg" alt="DSC04775.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04785.jpeg" data-full="photos/DSC04785.jpeg"><img src="thumbs/DSC04785.jpeg" alt="DSC04785.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04798.jpeg" data-full="photos/DSC04798.jpeg"><img src="thumbs/DSC04798.jpeg" alt="DSC04798.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04799.jpeg" data-full="photos/DSC04799.jpeg"><img src="thumbs/DSC04799.jpeg" alt="DSC04799.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04814.jpeg" data-full="photos/DSC04814.jpeg"><img src="thumbs/DSC04814.jpeg" alt="DSC04814.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04816.jpeg" data-full="photos/DSC04816.jpeg"><img src="thumbs/DSC04816.jpeg" alt="DSC04816.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04817.jpeg" data-full="photos/DSC04817.jpeg"><img src="thumbs/DSC04817.jpeg" alt="DSC04817.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04826.jpeg" data-full="photos/DSC04826.jpeg"><img src="thumbs/DSC04826.jpeg" alt="DSC04826.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04845.jpeg" data-full="photos/DSC04845.jpeg"><img src="thumbs/DSC04845.jpeg" alt="DSC04845.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04846.jpeg" data-full="photos/DSC04846.jpeg"><img src="thumbs/DSC04846.jpeg" alt="DSC04846.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04847.jpeg" data-full="photos/DSC04847.jpeg"><img src="thumbs/DSC04847.jpeg" alt="DSC04847.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04851.jpeg" data-full="photos/DSC04851.jpeg"><img src="thumbs/DSC04851.jpeg" alt="DSC04851.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04866.jpeg" data-full="photos/DSC04866.jpeg"><img src="thumbs/DSC04866.jpeg" alt="DSC04866.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04867.jpeg" data-full="photos/DSC04867.jpeg"><img src="thumbs/DSC04867.jpeg" alt="DSC04867.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04879.jpeg" data-full="photos/DSC04879.jpeg"><img src="thumbs/DSC04879.jpeg" alt="DSC04879.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04885.jpeg" data-full="photos/DSC04885.jpeg"><img src="thumbs/DSC04885.jpeg" alt="DSC04885.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04895.jpeg" data-full="photos/DSC04895.jpeg"><img src="thumbs/DSC04895.jpeg" alt="DSC04895.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04896.jpeg" data-full="photos/DSC04896.jpeg"><img src="thumbs/DSC04896.jpeg" alt="DSC04896.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04897.jpeg" data-full="photos/DSC04897.jpeg"><img src="thumbs/DSC04897.jpeg" alt="DSC04897.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04909.jpeg" data-full="photos/DSC04909.jpeg"><img src="thumbs/DSC04909.jpeg" alt="DSC04909.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04912.jpeg" data-full="photos/DSC04912.jpeg"><img src="thumbs/DSC04912.jpeg" alt="DSC04912.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04913.jpeg" data-full="photos/DSC04913.jpeg"><img src="thumbs/DSC04913.jpeg" alt="DSC04913.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04917.jpeg" data-full="photos/DSC04917.jpeg"><img src="thumbs/DSC04917.jpeg" alt="DSC04917.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04919.jpeg" data-full="photos/DSC04919.jpeg"><img src="thumbs/DSC04919.jpeg" alt="DSC04919.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04927.jpeg" data-full="photos/DSC04927.jpeg"><img src="thumbs/DSC04927.jpeg" alt="DSC04927.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04929.jpeg" data-full="photos/DSC04929.jpeg"><img src="thumbs/DSC04929.jpeg" alt="DSC04929.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04940.jpeg" data-full="photos/DSC04940.jpeg"><img src="thumbs/DSC04940.jpeg" alt="DSC04940.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04943.jpeg" data-full="photos/DSC04943.jpeg"><img src="thumbs/DSC04943.jpeg" alt="DSC04943.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04944.jpeg" data-full="photos/DSC04944.jpeg"><img src="thumbs/DSC04944.jpeg" alt="DSC04944.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04947.jpeg" data-full="photos/DSC04947.jpeg"><img src="thumbs/DSC04947.jpeg" alt="DSC04947.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04963.jpeg" data-full="photos/DSC04963.jpeg"><img src="thumbs/DSC04963.jpeg" alt="DSC04963.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04964.jpeg" data-full="photos/DSC04964.jpeg"><img src="thumbs/DSC04964.jpeg" alt="DSC04964.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04965.jpeg" data-full="photos/DSC04965.jpeg"><img src="thumbs/DSC04965.jpeg" alt="DSC04965.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04973.jpeg" data-full="photos/DSC04973.jpeg"><img src="thumbs/DSC04973.jpeg" alt="DSC04973.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04974.jpeg" data-full="photos/DSC04974.jpeg"><img src="thumbs/DSC04974.jpeg" alt="DSC04974.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04977.jpeg" data-full="photos/DSC04977.jpeg"><img src="thumbs/DSC04977.jpeg" alt="DSC04977.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04979.jpeg" data-full="photos/DSC04979.jpeg"><img src="thumbs/DSC04979.jpeg" alt="DSC04979.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04980.jpeg" data-full="photos/DSC04980.jpeg"><img src="thumbs/DSC04980.jpeg" alt="DSC04980.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04990.jpeg" data-full="photos/DSC04990.jpeg"><img src="thumbs/DSC04990.jpeg" alt="DSC04990.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04993.jpeg" data-full="photos/DSC04993.jpeg"><img src="thumbs/DSC04993.jpeg" alt="DSC04993.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04995.jpeg" data-full="photos/DSC04995.jpeg"><img src="thumbs/DSC04995.jpeg" alt="DSC04995.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC04996.jpeg" data-full="photos/DSC04996.jpeg"><img src="thumbs/DSC04996.jpeg" alt="DSC04996.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05001.jpeg" data-full="photos/DSC05001.jpeg"><img src="thumbs/DSC05001.jpeg" alt="DSC05001.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05005.jpeg" data-full="photos/DSC05005.jpeg"><img src="thumbs/DSC05005.jpeg" alt="DSC05005.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05006.jpeg" data-full="photos/DSC05006.jpeg"><img src="thumbs/DSC05006.jpeg" alt="DSC05006.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05021.jpeg" data-full="photos/DSC05021.jpeg"><img src="thumbs/DSC05021.jpeg" alt="DSC05021.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05022.jpeg" data-full="photos/DSC05022.jpeg"><img src="thumbs/DSC05022.jpeg" alt="DSC05022.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05023.jpeg" data-full="photos/DSC05023.jpeg"><img src="thumbs/DSC05023.jpeg" alt="DSC05023.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05024.jpeg" data-full="photos/DSC05024.jpeg"><img src="thumbs/DSC05024.jpeg" alt="DSC05024.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05025.jpeg" data-full="photos/DSC05025.jpeg"><img src="thumbs/DSC05025.jpeg" alt="DSC05025.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05040.jpeg" data-full="photos/DSC05040.jpeg"><img src="thumbs/DSC05040.jpeg" alt="DSC05040.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05048.jpeg" data-full="photos/DSC05048.jpeg"><img src="thumbs/DSC05048.jpeg" alt="DSC05048.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05053.jpeg" data-full="photos/DSC05053.jpeg"><img src="thumbs/DSC05053.jpeg" alt="DSC05053.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05059.jpeg" data-full="photos/DSC05059.jpeg"><img src="thumbs/DSC05059.jpeg" alt="DSC05059.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05060.jpeg" data-full="photos/DSC05060.jpeg"><img src="thumbs/DSC05060.jpeg" alt="DSC05060.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05074.jpeg" data-full="photos/DSC05074.jpeg"><img src="thumbs/DSC05074.jpeg" alt="DSC05074.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05076.jpeg" data-full="photos/DSC05076.jpeg"><img src="thumbs/DSC05076.jpeg" alt="DSC05076.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05090.jpeg" data-full="photos/DSC05090.jpeg"><img src="thumbs/DSC05090.jpeg" alt="DSC05090.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05095.jpeg" data-full="photos/DSC05095.jpeg"><img src="thumbs/DSC05095.jpeg" alt="DSC05095.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05099.jpeg" data-full="photos/DSC05099.jpeg"><img src="thumbs/DSC05099.jpeg" alt="DSC05099.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05105.jpeg" data-full="photos/DSC05105.jpeg"><img src="thumbs/DSC05105.jpeg" alt="DSC05105.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05106.jpeg" data-full="photos/DSC05106.jpeg"><img src="thumbs/DSC05106.jpeg" alt="DSC05106.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05109.jpeg" data-full="photos/DSC05109.jpeg"><img src="thumbs/DSC05109.jpeg" alt="DSC05109.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05111.jpeg" data-full="photos/DSC05111.jpeg"><img src="thumbs/DSC05111.jpeg" alt="DSC05111.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05118.jpeg" data-full="photos/DSC05118.jpeg"><img src="thumbs/DSC05118.jpeg" alt="DSC05118.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05122.jpeg" data-full="photos/DSC05122.jpeg"><img src="thumbs/DSC05122.jpeg" alt="DSC05122.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05126.jpeg" data-full="photos/DSC05126.jpeg"><img src="thumbs/DSC05126.jpeg" alt="DSC05126.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05132.jpeg" data-full="photos/DSC05132.jpeg"><img src="thumbs/DSC05132.jpeg" alt="DSC05132.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05134.jpeg" data-full="photos/DSC05134.jpeg"><img src="thumbs/DSC05134.jpeg" alt="DSC05134.jpeg" loading="lazy"></a>
+<a class="cell" href="photos/DSC05135.jpeg" data-full="photos/DSC05135.jpeg"><img src="thumbs/DSC05135.jpeg" alt="DSC05135.jpeg" loading="lazy"></a>
+</div>
+<footer>SHADOW LADIES PRO-AM TOURNAMENT 事務局<br>写真の取り扱いにはご配慮をお願いいたします。</footer>
+<div id="viewer">
+  <button id="closeBtn">× 閉じる</button>
+  <img id="viewImg" src="" alt="">
+  <button class="nav" id="prevBtn">‹</button>
+  <button class="nav" id="nextBtn">›</button>
+  <div class="bar"><a class="dl" id="dlLink" href="" download>保存する</a></div>
+</div>
+<script>
+  const cells = Array.from(document.querySelectorAll('.cell'));
+  const viewer = document.getElementById('viewer');
+  const viewImg = document.getElementById('viewImg');
+  const dlLink = document.getElementById('dlLink');
+  let idx = 0;
+  function show(i) {
+    idx = (i + cells.length) % cells.length;
+    const url = cells[idx].dataset.full;
+    viewImg.src = url; dlLink.href = url;
+  }
+  cells.forEach((c, i) => c.addEventListener('click', e => { e.preventDefault(); viewer.classList.add('open'); show(i); }));
+  document.getElementById('closeBtn').addEventListener('click', () => viewer.classList.remove('open'));
+  document.getElementById('prevBtn').addEventListener('click', () => show(idx - 1));
+  document.getElementById('nextBtn').addEventListener('click', () => show(idx + 1));
+  viewer.addEventListener('click', e => { if (e.target === viewer) viewer.classList.remove('open'); });
+</script>
+</body>
+</html>
